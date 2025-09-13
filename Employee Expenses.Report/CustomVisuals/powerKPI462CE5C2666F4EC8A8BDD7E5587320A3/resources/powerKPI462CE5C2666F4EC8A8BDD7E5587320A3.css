@@ -1,0 +1,296 @@
+/**
+ *  Power BI Visualizations
+ *
+ *  Copyright (c) Microsoft Corporation
+ *  All rights reserved. 
+ *  MIT License
+ *
+ *  Permission is hereby granted, free of charge, to any person obtaining a copy
+ *  of this software and associated documentation files (the ""Software""), to deal
+ *  in the Software without restriction, including without limitation the rights
+ *  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ *  copies of the Software, and to permit persons to whom the Software is
+ *  furnished to do so, subject to the following conditions:
+ *
+ *  The above copyright notice and this permission notice shall be included in 
+ *  all copies or substantial portions of the Software.
+ *
+ *  THE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
+ *  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, 
+ *  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE 
+ *  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER 
+ *  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ *  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ *  THE SOFTWARE.
+ */
+.vcBody,
+.powerKPI,
+.powerKPI * {
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+.powerKPI .visualYAxis,
+.powerKPI .visualXAxisContainer,
+.powerKPI .svgComponentContainer {
+  height: 0;
+}
+.powerKPI .italicStyle {
+  font-style: italic;
+}
+.powerKPI .boldStyle {
+  font-weight: bold;
+}
+.powerKPI .displayFlex {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.powerKPI .columnLayout {
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+.powerKPI .columnReversedLayout {
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: reverse;
+  -ms-flex-direction: column-reverse;
+  flex-direction: column-reverse;
+}
+.powerKPI .rowLayout {
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: row;
+  flex-direction: row;
+}
+.powerKPI .rowReversedLayout {
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: reverse;
+  -ms-flex-direction: row-reverse;
+  flex-direction: row-reverse;
+}
+.powerKPI .invisible {
+  display: none !important;
+}
+.powerKPI .hiddenElement {
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+.powerKPI .textOverflow {
+  overflow: hidden;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.powerKPI .commonComponent {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.powerKPI .commonComponent .legend {
+  margin: 0 !important;
+  position: static !important;
+  display: block !important;
+}
+.powerKPI .layoutComponent {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+.powerKPI .kpiComponentRow > * {
+  -webkit-box-flex: 1;
+  -ms-flex-positive: 1;
+  flex-grow: 1;
+}
+.powerKPI .kpiComponentRow .alignLeft {
+  -ms-flex-item-align: start;
+  align-self: flex-start;
+}
+.powerKPI .kpiComponentRow .alignCenter {
+  -ms-flex-item-align: center;
+  align-self: center;
+}
+.powerKPI .kpiComponentRow .alignRight {
+  -ms-flex-item-align: end;
+  align-self: flex-end;
+}
+.powerKPI .kpiComponentRow .contentLeft {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  justify-content: flex-start;
+}
+.powerKPI .kpiComponentRow .contentRight {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  justify-content: flex-end;
+}
+.powerKPI .kpiComponentColumn {
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  align-items: flex-start;
+}
+.powerKPI .kpiComponentColumn > * {
+  max-width: 100%;
+}
+.powerKPI .kpiComponent {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  max-width: 33%;
+  padding-bottom: 5px;
+  padding-top: 5px;
+}
+.powerKPI .kpiComponent .dateKPIComponent {
+  -webkit-box-ordinal-group: 2;
+  -ms-flex-order: 1;
+  order: 1;
+}
+.powerKPI .kpiComponent .valueKPIComponent {
+  -webkit-box-ordinal-group: 3;
+  -ms-flex-order: 2;
+  order: 2;
+}
+.powerKPI .kpiComponent .varianceComponentWithCustomLabel {
+  -webkit-box-ordinal-group: 4;
+  -ms-flex-order: 3;
+  order: 3;
+}
+.powerKPI .kpiComponent .varianceComponentWithSymbol {
+  -webkit-box-ordinal-group: 5;
+  -ms-flex-order: 4;
+  order: 4;
+}
+.powerKPI .kpiComponent .captionKPIComponent {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+.powerKPI .kpiComponent .captionKPIComponent .captionKPIComponentInnerContainer {
+  max-width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+.powerKPI .kpiComponent .captionKPIComponent .captionKPIComponentInnerContainer .kpiCaption,
+.powerKPI .kpiComponent .captionKPIComponent .captionKPIComponentInnerContainer .kpiCaptionContainer {
+  overflow: hidden;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.powerKPI .kpiComponent .captionKPIComponent .captionKPIComponentInnerContainer .kpiCaptionContainer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: row;
+  flex-direction: row;
+}
+.powerKPI .kpiComponent .varianceComponentWithSymbol .captionKPIComponentInnerContainer .kpiIndicator {
+  padding: 2px 3px 0px 3px;
+}
+.powerKPI .kpiComponent .varianceComponentWithSymbol .captionKPIComponentInnerContainer .fakedKPIIndicator {
+  padding: 2px 0px 0px 3px !important;
+  width: 1em !important;
+  height: 1px !important;
+}
+.powerKPI .plot {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  justify-content: flex-start;
+}
+.powerKPI .plot .visualYAxis {
+  -webkit-box-ordinal-group: 2;
+  -ms-flex-order: 1;
+  order: 1;
+}
+.powerKPI .plot .verticalLineComponent .verticalLine {
+  stroke: #666;
+  pointer-events: none;
+  stroke-width: 1px;
+}
+.powerKPI .plot .svgComponent {
+  -webkit-box-ordinal-group: 3;
+  -ms-flex-order: 2;
+  order: 2;
+  overflow: hidden;
+}
+.powerKPI .plot .svgComponent .svgComponentContainer {
+  overflow: visible;
+}
+.powerKPI .plot .svgComponent .svgComponentContainer * {
+  pointer-events: none;
+}
+.powerKPI .plot .svgComponent .multiLineComponent .dottedLine {
+  stroke-dasharray: 1, 5;
+}
+.powerKPI .plot .svgComponent .multiLineComponent .dashedLine {
+  stroke-dasharray: 5, 10;
+}
+.powerKPI .plot .svgComponent .multiLineComponent .dotDashedLine {
+  stroke-dasharray: 5, 5, 1, 5;
+}
+.powerKPI .plot .svgComponent .multiLineComponent .multiLine .line {
+  fill: transparent;
+}
+.powerKPI .plot .svgComponent .labelsComponent .label {
+  text-anchor: middle;
+  pointer-events: none;
+}
+.powerKPI .plot .visualXAxis {
+  -webkit-box-ordinal-group: 4;
+  -ms-flex-order: 3;
+  order: 3;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  justify-content: flex-end;
+}
+.powerKPI .plot .visualXAxis .visualXAxisContainer {
+  overflow: visible;
+}
+.powerKPI .plot .visualXAxis,
+.powerKPI .plot .visualYAxis {
+  overflow: visible;
+}
+.powerKPI .plot .visualXAxis .tick line,
+.powerKPI .plot .visualYAxis .tick line,
+.powerKPI .plot .visualXAxis .tick path,
+.powerKPI .plot .visualYAxis .tick path {
+  display: none !important;
+}
+.powerKPI .subtitleComponent .subtitle {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: pre;
+}
+
+.visual-icon.powerKPI462CE5C2666F4EC8A8BDD7E5587320A3 {
+    background-image: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4NCjxzdmcgd2lkdGg9IjIwcHgiIGhlaWdodD0iMjBweCIgdmlld0JveD0iMCAwIDIwIDIwIiB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHN0eWxlPSJiYWNrZ3JvdW5kOiAjNDQ0NDQ0OyI+DQogICAgPCEtLSBHZW5lcmF0b3I6IFNrZXRjaCA0NC4xICg0MTQ1NSkgLSBodHRwOi8vd3d3LmJvaGVtaWFuY29kaW5nLmNvbS9za2V0Y2ggLS0+DQogICAgPHRpdGxlPnBvd2VyS1BJX2ljb25AMXg8L3RpdGxlPg0KICAgIDxkZXNjPkNyZWF0ZWQgd2l0aCBTa2V0Y2guPC9kZXNjPg0KICAgIDxkZWZzPjwvZGVmcz4NCiAgICA8ZyBpZD0iUGFnZS0xIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJldmVub2RkIj4NCiAgICAgICAgPGcgaWQ9InBvd2VyS1BJX2ljb24iPg0KICAgICAgICAgICAgPHJlY3QgaWQ9IlJlY3RhbmdsZS00IiBmaWxsPSIjRkZGRkZGIiB4PSIxIiB5PSIxIiB3aWR0aD0iMTgiIGhlaWdodD0iMTgiPjwvcmVjdD4NCiAgICAgICAgICAgIDxwb2x5Z29uIGlkPSJSZWN0YW5nbGUtMy1Db3B5LTIiIGZpbGw9IiNGRDYyNUUiIHBvaW50cz0iMTEgMyAxNSAzIDEzIDYiPjwvcG9seWdvbj4NCiAgICAgICAgICAgIDxwb2x5Z29uIGlkPSJSZWN0YW5nbGUtMy1Db3B5LTMiIGZpbGw9IiMwMUI4QUEiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcuMDAwMDAwLCA0LjUwMDAwMCkgc2NhbGUoMSwgLTEpIHRyYW5zbGF0ZSgtNy4wMDAwMDAsIC00LjUwMDAwMCkgIiBwb2ludHM9IjUgMyA5IDMgNyA2Ij48L3BvbHlnb24+DQogICAgICAgICAgICA8cG9seWxpbmUgaWQ9IlBhdGgtNSIgc3Ryb2tlPSIjRkU5NjY2IiBwb2ludHM9IjIgMTYgMyAxNiAxMS45ODUwNzQ2IDEwIDE3IDEzLjkyMzA3NjkgMTggMTMuOTIzMDc2OSI+PC9wb2x5bGluZT4NCiAgICAgICAgICAgIDxwb2x5bGluZSBpZD0iUGF0aC00IiBzdHJva2U9IiMzNTk5QjgiIHBvaW50cz0iMiAxMi43NzEzMTMyIDMgMTIuNzcxMzEzMiA1Ljk5MzA0NjgyIDkuNzM1MDIyOTcgMTEuNzY1MzUxNCAxMy40MjE5NDY4IDE3IDguNSAxOCA4LjUiPjwvcG9seWxpbmU+DQogICAgICAgICAgICA8cmVjdCBpZD0iUmVjdGFuZ2xlIiBmaWxsPSIjODA4MDgwIiB4PSIyIiB5PSI4IiB3aWR0aD0iMSIgaGVpZ2h0PSIxMCI+PC9yZWN0Pg0KICAgICAgICAgICAgPHJlY3QgaWQ9IlJlY3RhbmdsZS1Db3B5LTIiIGZpbGw9IiM4MDgwODAiIHg9IjIiIHk9IjE3IiB3aWR0aD0iMTYiIGhlaWdodD0iMSI+PC9yZWN0Pg0KICAgICAgICA8L2c+DQogICAgPC9nPg0KPC9zdmc+);
+}

@@ -1,0 +1,29 @@
+{
+  "version": "1.8.3",
+  "author": {
+    "name": "dataviz.boutique",
+    "email": "info@dataviz.boutique"
+  },
+  "resources": [
+    {
+      "resourceId": "rId0",
+      "sourceType": 5,
+      "file": "resources/ultimateVariance9712E1351D4E4FA89077ED4D9351DC71.pbiviz.json"
+    }
+  ],
+  "visual": {
+    "guid": "ultimateVariance9712E1351D4E4FA89077ED4D9351DC71",
+    "name": "UltimateVarianceFree1.8.3",
+    "displayName": "Ultimate Variance 1.8.3 Free Version",
+    "version": "1.8.3",
+    "description": "The Power BI Ultimate Variance Chart Custom Visual has basically 3 Chart Types included. The base visual shows a value, reference value and deviation",
+    "supportUrl": "http://dataviz.boutique",
+    "gitHubUrl": "",
+    "visualClassName": "Visual"
+  },
+  "metadata": {
+    "pbivizjson": {
+      "resourceId": "rId0"
+    }
+  }
+}

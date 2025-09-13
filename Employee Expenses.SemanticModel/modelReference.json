@@ -1,0 +1,5 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/semanticModel/modelReference/2.0.0/schema.json",
+  "connectionString": "Data Source=ams2wp-bwc20-3\\dwh_prod_tab;Initial Catalog=Employee Expenses;Cube=",
+  "connectionType": "analysisServicesDatabaseLive"
+}

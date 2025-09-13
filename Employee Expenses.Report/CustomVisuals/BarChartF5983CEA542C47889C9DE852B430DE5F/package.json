@@ -1,0 +1,29 @@
+{
+  "version": "1.4.0",
+  "author": {
+    "name": "Microsoft",
+    "email": "pbicvsupport@microsoft.com"
+  },
+  "resources": [
+    {
+      "resourceId": "rId0",
+      "sourceType": 5,
+      "file": "resources/BarChartF5983CEA542C47889C9DE852B430DE5F.pbiviz.json"
+    }
+  ],
+  "visual": {
+    "guid": "BarChartF5983CEA542C47889C9DE852B430DE5F",
+    "name": "Bar Chart",
+    "displayName": "Horizontal Bar Chart",
+    "version": "1.4.0",
+    "description": "A horizontal bar chart that saves space by putting the category labels inside the bars",
+    "supportUrl": "cidevs@microsoft.com",
+    "gitHubUrl": "https://github.com/Microsoft/PowerBI-Visuals-HorizontalBarChart",
+    "visualClassName": "BarChart"
+  },
+  "metadata": {
+    "pbivizjson": {
+      "resourceId": "rId0"
+    }
+  }
+}

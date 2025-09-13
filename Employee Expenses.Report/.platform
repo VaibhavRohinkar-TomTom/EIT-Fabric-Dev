@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Employee Expenses"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e5823ba7-bcb0-bac1-4b62-305c82d1e04c"
+  }
+}
